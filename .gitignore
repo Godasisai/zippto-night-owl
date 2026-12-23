@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Large local SQLite DB (can be rebuilt from raw data via scripts/build_pipeline.py)
+# Processed parquet/json/csv files stay tracked so Streamlit Community Cloud deploys instantaneously!
+data/zippto.db
+data/raw/
+
+# OS
+.DS_Store
+Thumbs.db
